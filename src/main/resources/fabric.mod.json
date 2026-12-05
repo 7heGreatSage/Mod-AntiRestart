@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mod-reloader",
+  "version": "${version}",
+  "name": "Mod Reloader",
+  "description": "Adds a Reload Mods button to the Minecraft main menu to scan the mods folder, hot-load compatible mods, reload resources, and report mods that require a restart.",
+  "authors": [
+    "ModReloader"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.modreloader.ModReloaderClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

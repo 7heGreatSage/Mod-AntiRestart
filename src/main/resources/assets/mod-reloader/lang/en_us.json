@@ -1,0 +1,7 @@
+{
+  "mod-reloader.button.reload": "Reload Mods",
+  "mod-reloader.screen.title": "Mod Reload Results",
+  "mod-reloader.screen.done": "Done",
+  "mod-reloader.toast.title": "Mod Reloader",
+  "mod-reloader.toast.summary": "Loaded %d new, %d need restart"
+}
